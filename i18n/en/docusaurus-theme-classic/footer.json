@@ -1,0 +1,42 @@
+{
+  "link.title.FriendMap": {
+    "message": "FriendMap",
+    "description": "The title of the footer links column with title=FriendMap in the footer"
+  },
+  "link.title.Handbuch": {
+    "message": "Handbook",
+    "description": "The title of the footer links column with title=Handbuch in the footer"
+  },
+  "link.title.Rechtliches": {
+    "message": "Legal",
+    "description": "The title of the footer links column with title=Rechtliches in the footer"
+  },
+  "link.item.label.Zur App": {
+    "message": "Open the app",
+    "description": "The label of footer link with label=Zur App linking to https://friendmap.ch"
+  },
+  "link.item.label.App herunterladen": {
+    "message": "Download the app",
+    "description": "The label of footer link with label=App herunterladen linking to https://friendmap.ch/app"
+  },
+  "link.item.label.Erste Schritte": {
+    "message": "Getting started",
+    "description": "The label of footer link with label=Erste Schritte linking to /getting-started"
+  },
+  "link.item.label.Sicherheit": {
+    "message": "Security",
+    "description": "The label of footer link with label=Sicherheit linking to /security"
+  },
+  "link.item.label.Datenschutz": {
+    "message": "Privacy",
+    "description": "The label of footer link with label=Datenschutz linking to https://friendmap.ch/datenschutz"
+  },
+  "link.item.label.Impressum": {
+    "message": "Imprint",
+    "description": "The label of footer link with label=Impressum linking to https://friendmap.ch/impressum"
+  },
+  "copyright": {
+    "message": "© 2026 FriendMap",
+    "description": "The footer copyright"
+  }
+}

@@ -1,0 +1,51 @@
+---
+id: releases-copies-transfers
+title: Releases, copies & transfers
+description: Release, copy, or transfer contacts that involve another person.
+---
+
+# Releases, copies & transfers
+
+When several people work together, contacts belong to different owners.
+FriendMap has clear rules about who can do what.
+
+![Release requests and copy notices on the group page](/img/placeholder.svg)
+*Release requests and notices about copies appear on the group page.*
+
+## Releases
+
+**Someone else's contact** can only be added to a group its owner doesn't own
+with the **owner's consent**.
+
+1. You request a release; the owner receives a **request**.
+2. The owner decides and sets the **type of access**:
+   - **View** – the group can only see the contact.
+   - **Edit** – the group can also edit it.
+3. After a **rejection**, the contact is blocked for 7 days.
+
+Only the owner can still delete the contact.
+
+## Copies
+
+You can **copy** a contact to have your own version in your group.
+The copy stays linked to the original, and the **owner is
+told** who copied it. The notice never names the target group.
+
+## Transfers
+
+A **transfer** moves a contact completely to a new owner – including
+responsibility for the data.
+
+1. You start a transfer to another person.
+2. **Both sides** have to **confirm** explicitly.
+3. Before accepting, the recipient sees only **names and the groups that will remain**.
+4. A pending transfer expires after 14 days; after a rejection, there is a
+   7-day block.
+
+Relationships are kept as long as both contacts exist. Accepted
+transfers remain stored as a record (names, number, time).
+
+:::note
+The **"Own contacts only"** role in a shared group means that you see and
+manage only your own contacts there.
+:::

@@ -1,0 +1,31 @@
+/* FriendMap-Handbuch: dezente Markenfarben, helles Standard-Thema. */
+:root {
+  --ifm-color-primary: #2f6f6b;
+  --ifm-color-primary-dark: #2a6460;
+  --ifm-color-primary-darker: #275e5a;
+  --ifm-color-primary-darkest: #204d4a;
+  --ifm-color-primary-light: #347a76;
+  --ifm-color-primary-lighter: #37807c;
+  --ifm-color-primary-lightest: #3f928d;
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: #6fc3bd;
+  --ifm-color-primary-dark: #57b8b1;
+  --ifm-color-primary-darker: #4bb2ab;
+  --ifm-color-primary-darkest: #3c938d;
+  --ifm-color-primary-light: #87cec9;
+  --ifm-color-primary-lighter: #93d3cf;
+  --ifm-color-primary-lightest: #b7e2df;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+}
+
+/* Screenshots im Handbuch bekommen einen leichten Rahmen. */
+.markdown img {
+  border-radius: 10px;
+  border: 1px solid var(--ifm-color-emphasis-200);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+  max-width: 100%;
+}

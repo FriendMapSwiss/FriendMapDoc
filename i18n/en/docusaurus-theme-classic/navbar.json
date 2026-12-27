@@ -1,0 +1,26 @@
+{
+  "logo.alt": {
+    "message": "FriendMap",
+    "description": "The alt text of navbar logo"
+  },
+  "item.label.Erste Schritte": {
+    "message": "Getting started",
+    "description": "Navbar item with label Erste Schritte"
+  },
+  "item.label.Kontakte": {
+    "message": "Contacts",
+    "description": "Navbar item with label Kontakte"
+  },
+  "item.label.Stammbaum": {
+    "message": "Family tree",
+    "description": "Navbar item with label Stammbaum"
+  },
+  "item.label.friendmap.ch": {
+    "message": "friendmap.ch",
+    "description": "Navbar item with label friendmap.ch"
+  },
+  "item.label.GitHub": {
+    "message": "GitHub",
+    "description": "Navbar item with label GitHub"
+  }
+}

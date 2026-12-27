@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="Screenshot folgt">
+  <rect width="1200" height="750" rx="16" fill="#eef4f3"/>
+  <rect x="0.5" y="0.5" width="1199" height="749" rx="16" fill="none" stroke="#cfe0de"/>
+  <circle cx="600" cy="320" r="70" fill="none" stroke="#9cc3bf" stroke-width="8"/>
+  <path d="M568 320h64M600 288v64" stroke="#9cc3bf" stroke-width="8" stroke-linecap="round"/>
+  <text x="600" y="440" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="40" fill="#2f6f6b">Screenshot folgt</text>
+  <text x="600" y="486" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="26" fill="#6b8c89">mit Demo-Daten · screenshot coming with demo data</text>
+</svg>
