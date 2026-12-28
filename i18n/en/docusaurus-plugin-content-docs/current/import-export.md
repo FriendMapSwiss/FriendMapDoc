@@ -40,7 +40,8 @@ written differently (`0` or `+41`). For each person, you choose:
 
 Merging doesn't lose anything: **your existing details stay** unless you explicitly
 choose **Take over**. Only empty fields, additional phone numbers and email addresses,
-and a missing birth year are filled in without asking.
+and a missing birth year are filled in without asking. The same phone number with and
+without its country code isn't added twice.
 
 ### Relationships
 

@@ -44,14 +44,18 @@ Im Reiter **Teilen & Freigaben** einer Gruppe:
 3. Die Person erhält eine **Einladung** per E-Mail und nimmt sie an. Wer noch kein
    Konto hat, kann sich über die Einladung registrieren.
 4. Lässt du die E-Mail-Adresse leer, entsteht ein **Einladungs-Link** zum Weitergeben.
+   Du wählst, **für wie viele Personen** er gilt.
 
 Offene Einladungen siehst du im Teilen-Panel und kannst sie **erneuern**.
 
-:::info
-Ein **Einladungs-Link gilt für eine Person** und läuft nach 7 Tagen ab. Sobald jemand
-damit beitritt, ist er verbraucht. Für eine ganze Familie erstellst du pro Person einen
-eigenen Link oder lädst die Personen einzeln per E-Mail ein. Gib den Link nur Personen,
-denen du vertraust: Wer ihn zuerst öffnet und annimmt, ist in der Gruppe.
+:::info Ein Link für die ganze Familie
+Ein Einladungs-Link gilt für **eine Person** oder für **bis zu 5, 10 oder 20 Personen**.
+Im Reiter siehst du, wie viele schon beigetreten sind. Nach **7 Tagen** oder wenn alle
+Plätze vergeben sind, funktioniert der Link nicht mehr. Du kannst ihn auch jederzeit
+widerrufen.
+
+Wer den Link hat, kommt in die Gruppe. Gib ihn deshalb nur an Personen weiter, denen du
+vertraust. Admin-Rechte lassen sich nicht über einen Link für mehrere Personen vergeben.
 :::
 
 ## Öffentliche Vorschau

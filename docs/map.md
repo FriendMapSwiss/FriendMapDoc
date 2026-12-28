@@ -32,7 +32,7 @@ legt einen neuen Kontakt an und übernimmt die **Adresse** dieses Punktes.
 
 ## Adresse und Koordinaten
 
-Im Kontaktformular kannst du die Adresse **suchen**, auf die Karte **tippen**, die
+Im Kontaktformular kannst du die Adresse mit dem Knopf **Suchen** finden, auf die Karte **tippen**, die
 Markierung **ziehen** oder deinen **Standort** verwenden. FriendMap ermittelt die
 Koordinaten automatisch; du kannst sie auch löschen.
 

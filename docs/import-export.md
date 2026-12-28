@@ -43,6 +43,7 @@ unterschiedlicher Schreibweise der Nummer (`0` oder `+41`). Du wählst je Person
 Beim Zusammenführen geht nichts verloren: **Deine bestehenden Angaben bleiben**, ausser
 du wählst ausdrücklich **Übernehmen**. Ohne Rückfrage ergänzt werden nur leere Felder,
 zusätzliche Telefonnummern und E-Mail-Adressen sowie ein fehlendes Geburtsjahr.
+Dieselbe Telefonnummer mit und ohne Vorwahl wird nicht doppelt eingetragen.
 
 ### Verbindungen
 

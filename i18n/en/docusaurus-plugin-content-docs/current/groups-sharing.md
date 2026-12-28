@@ -44,15 +44,17 @@ On a group's **Sharing & permissions** tab:
 3. The person receives an **invitation** by email and accepts it. Anyone without an
    account can register from the invitation.
 4. If you leave the email address empty, FriendMap creates an **invitation link** for you
-   to pass on.
+   to pass on. You choose **how many people** it is for.
 
 You can see pending invitations in the sharing panel and **renew** them.
 
-:::info
-An **invitation link works for one person** and expires after 7 days. Once someone has
-joined with it, it is used up. For a whole family, create a separate link for each person
-or invite everyone individually by email. Only give the link to people you trust:
-whoever opens and accepts it first is in the group.
+:::info One link for the whole family
+An invitation link works for **one person** or for **up to 5, 10, or 20 people**. The tab
+shows how many have already joined. The link stops working after **7 days** or once all
+places are taken. You can also revoke it at any time.
+
+Anyone who has the link gets into the group, so only share it with people you trust. A link
+for several people can't grant admin rights.
 :::
 
 ## Public preview
