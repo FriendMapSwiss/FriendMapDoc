@@ -6,7 +6,8 @@ description: Konto, Anzeige, Zeitzone, Standard-Gruppen und persönliche Einstel
 
 # Profil & Einstellungen
 
-Dein Profil ist in Reiter gegliedert. Jede Einstellung speichert sofort.
+Dein Profil ist in Reiter gegliedert. Einstellungen unter **Anzeige** speichern sofort,
+bei Konto und Benachrichtigungen tippst du auf **Speichern**.
 
 ![Profil mit den Reitern Konto, Anzeige, Benachrichtigungen und Sicherheit](/img/profile-display.png)
 *Das Profil bündelt Konto, Anzeige, Benachrichtigungen und Sicherheit.*
@@ -16,7 +17,12 @@ Dein Profil ist in Reiter gegliedert. Jede Einstellung speichert sofort.
 - **Name** ändern.
 - **E-Mail-Adresse** ändern – zur Sicherheit wird der Wechsel **doppelt bestätigt**
   (über die alte und die neue Adresse).
-- **Sprache** der Oberfläche wählen.
+- **Sprache** der Oberfläche wählen. Das geht auch jederzeit über das Symbol oben rechts.
+  Bist du angemeldet, merkt sich FriendMap die Wahl für alle deine Geräte.
+- **Konto löschen** – siehe [Sicherheit](security.md).
+
+![Reiter Konto mit Name, E-Mail und Sprache](/img/profile-account.png)
+*Name, E-Mail-Adresse, Sprache und Standard-Gruppen stehen im Reiter Konto.*
 
 ## Anzeige
 
@@ -31,14 +37,14 @@ Dein Profil ist in Reiter gegliedert. Jede Einstellung speichert sofort.
 
 ## Benachrichtigungen
 
-Erinnerungen und ihre Uhrzeit – siehe [Erinnerungen](reminders-calendar.md).
+Erinnerungen, ihre Uhrzeit und das Kalenderabo – siehe [Erinnerungen](reminders-calendar.md).
 
 ## Standard-Gruppen
 
-Lege fest, in welche [Gruppen](groups-sharing.md) neue Kontakte automatisch kommen.
+Im Reiter **Konto** legst du fest, in welche [Gruppen](groups-sharing.md) neue Kontakte automatisch kommen.
 Diese Auswahl gilt nur für dich.
 
 ## Sicherheit
 
-Passwort, Zwei-Faktor-Schutz, Passkeys, aktive Sitzungen und Konto löschen – siehe
+Passwort, Zwei-Faktor-Schutz, Passkeys und aktive Sitzungen – siehe
 [Sicherheit](security.md).

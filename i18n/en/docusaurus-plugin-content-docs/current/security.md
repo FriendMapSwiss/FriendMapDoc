@@ -8,7 +8,7 @@ description: Password, two-factor protection, passkeys, sessions, and account de
 
 FriendMap protects your data. You manage everything under **Profile → Security**.
 
-![Security settings with two-factor protection and sessions](/img/profile-security.png)
+![Security settings with two-factor protection and sessions](/img/en/profile-security.png)
 *Under Security, you'll find your password, two-factor protection, passkeys, and your sessions.*
 
 ## Password
@@ -38,7 +38,7 @@ the next time it goes online.
 
 ## Delete your account
 
-You can delete your account under **Profile → Security**. First, a
+You can delete your account under **Profile → Account**. First, a
 **preview** shows what will happen to your groups and contacts:
 
 - You can transfer **your own groups** to another person or delete them.

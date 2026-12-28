@@ -24,7 +24,8 @@ Offline-Bereitschaft.
 
 Einige Funktionen brauchen eine Verbindung – etwa das **Teilen**, **Freigaben**,
 **Übergaben**, die **Beziehungsseite** sowie **Karte** und **Stammbaum** beim
-erstmaligen Laden. Offline erfasste Änderungen an Kontakten werden nachgeführt,
+erstmaligen Laden. Von der Karte sind offline nur bereits angesehene Ausschnitte
+verfügbar. Offline erfasste Änderungen an Kontakten werden nachgeführt,
 sobald du online bist.
 
 ## Nach längerer Offline-Zeit

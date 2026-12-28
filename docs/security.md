@@ -38,7 +38,7 @@ verliert aber beim nächsten Online-Zugriff den Zugang.
 
 ## Konto löschen
 
-Unter **Profil → Sicherheit** kannst du dein Konto löschen. Zuerst zeigt eine
+Unter **Profil → Konto** kannst du dein Konto löschen. Zuerst zeigt eine
 **Vorschau**, was mit deinen Gruppen und Kontakten geschieht:
 
 - **Eigene Gruppen** kannst du an eine andere Person übergeben oder löschen.

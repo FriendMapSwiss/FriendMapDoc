@@ -17,7 +17,7 @@ Unter **Profil → Benachrichtigungen** aktivierst du Erinnerungen und legst fes
 
 - **woran** erinnert wird – Geburtstage, weitere Daten, Namenstage, Haustier-Geburtstage,
 - die **Uhrzeit** der Erinnerung (in deiner Zeitzone),
-- optionale **Vorlauftage**, damit du rechtzeitig Bescheid weisst.
+- bei Geburtstagen optionale **Vorlauftage** (1, 7 oder 30), damit du rechtzeitig Bescheid weisst.
 
 Beim ersten Aktivieren fragt FriendMap nach der Erlaubnis für Benachrichtigungen.
 
@@ -43,7 +43,7 @@ aktivierst dies ausdrücklich im Profil. Das Alter wird als „wäre … geworde
 
 ## Kalender abonnieren
 
-Unter **Profil → Sicherheit/Kalender** kannst du einen **Kalender-Link (ICS)**
+Unter **Profil → Benachrichtigungen → Kalenderabo** kannst du einen **Kalender-Link (ICS)**
 erzeugen und in deiner Kalender-App abonnieren. So erscheinen Geburtstage und
 gewählte Kategorien direkt im Kalender. Der Link ist geheim – gib ihn nur weiter,
 wenn du den Kalender wirklich teilen willst, und widerrufe ihn bei Bedarf.

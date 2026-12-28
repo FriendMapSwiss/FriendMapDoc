@@ -9,8 +9,8 @@ description: Organize contacts into groups and share them with others.
 Groups organize your contacts – and they are what you can **share**
 with others.
 
-![Group details with member list and sharing panel](/img/group-share.png)
-*A group shows its members and – on the "Share" tab – who it is shared with.*
+![Group with its member list](/img/en/group-members.png)
+*A group shows its members. The "Sharing & permissions" tab shows who it is shared with.*
 
 ## Manage groups
 
@@ -23,8 +23,8 @@ with others.
 
 When you share a group, the other person gets a **role**:
 
-- **Viewer** – can only view the group.
-- **Editor** – can edit the group's contacts.
+- **View** – can only view the group.
+- **Edit** – can edit the group's contacts.
 - **Admin** – can also manage the group and share it further.
 - **Own contacts only** – sees and manages only their **own** contacts in the group,
   not other people's members.
@@ -34,15 +34,26 @@ remove it from the group.
 
 ## Share a group
 
-On a group's **Share** tab:
+![Sharing & permissions tab with email address and role](/img/en/group-share.png)
+*Invite people and change their role here.*
+
+On a group's **Sharing & permissions** tab:
 
 1. Search for an **existing person** or enter an **email address**.
 2. Choose the **role**.
-3. Registered people get access right away; unknown addresses receive
-   an **invitation** by email. Without an email address, an **invitation link** is created
-   for you to pass on.
+3. The person receives an **invitation** by email and accepts it. Anyone without an
+   account can register from the invitation.
+4. If you leave the email address empty, FriendMap creates an **invitation link** for you
+   to pass on.
 
 You can see pending invitations in the sharing panel and **renew** them.
+
+:::info
+An **invitation link works for one person** and expires after 7 days. Once someone has
+joined with it, it is used up. For a whole family, create a separate link for each person
+or invite everyone individually by email. Only give the link to people you trust:
+whoever opens and accepts it first is in the group.
+:::
 
 ## Public preview
 
@@ -51,6 +62,6 @@ You can share a **guest preview** of a group. Guests see only a
 
 ## Other people's contacts
 
-If a contact belongs to someone else, you need their **release** to add it to a
+If a contact belongs to someone else, you need their **permission** to add it to a
 group that isn't theirs. Learn more under
-[Releases, copies & transfers](releases-copies-transfers.md).
+[Permissions, copies & transfers](releases-copies-transfers.md).

@@ -9,8 +9,8 @@ description: Connect people, manage relationship types, and explore the family t
 FriendMap records **how people are connected** and shows this as a
 family tree.
 
-![Family tree with several generations](/img/tree.png)
-*The family tree shows generations and connections; you can move any person to the center.*
+![Family tree with two families and colored generations](/img/en/tree.png)
+*Each family has its own frame, and each generation has its own color.*
 
 ## Add relationships
 
@@ -21,8 +21,22 @@ another and choose the **type** – for example father, daughter, partner, or fr
   on the other.
 - When you choose a type, FriendMap suggests the **matching counterpart** and fills in
   a missing gender accordingly.
-- **Suggestions** point out other likely relationships (for example, shared
-  siblings). You can accept them with one tap or dismiss them.
+
+## Suggestions
+
+From the relationships you've recorded, FriendMap works out others, such as grandparents,
+uncles, or cousins. The **Relationships** page lists them by person:
+
+![Suggestions for Jonas Muster with explanations](/img/en/relationships.png)
+*The suggested person and their role are at the top, with the explanation below.*
+
+1. Tap a person to open their suggestions. If there are many people, use the search above.
+2. Read the explanation. It names everyone involved step by step, for example "Mia Muster
+   is the mother of Jonas Muster. Tom Muster is the brother of Mia Muster." – so Tom is
+   Jonas's uncle.
+3. **Apply** or **dismiss** the suggestion. Dismissed suggestions don't come back.
+
+You'll find the same suggestions in the person's contact form.
 
 ## Relationship types and colors
 
@@ -38,15 +52,35 @@ explains the reason and offers a fix where possible.
 
 ## The family tree
 
-By default, the **Family tree** page shows the entire tree. You can:
+The **Family tree** page shows all families at once. It opens at the area around your own
+contact.
 
-- switch between the **All**, **Bloodline**, and **own** views,
-- use the **generation filter** to show only 2–3 generations around a person,
-- move a person to the center using search, a click, or the **"Show in family tree"** link
-  (from the contact details or the map),
-- show and hide families using the legend.
+- Each **family** has its own frame with a title.
+- Each **generation** has a number and a color that are the same in every family.
+- **Couples** share a box. People who married into a family also appear in their own
+  family of origin. The **arrow** next to the name jumps there.
+- **Dashed** lines show a position that is only derived from siblings or step-parents.
+
+Move the tree with your finger or the mouse, and zoom with two fingers or the mouse
+wheel. Tap a person to open their details.
+
+### Search, filter, and fit to screen
+
+![Family tree with the filter open](/img/en/tree-filter.png)
+*The filter shows or hides partners, friends, and the stepfamily.*
+
+- **Family selection** – choose a single family instead of all of them.
+- **People search** – the tree jumps to the person and highlights them and their line.
+- **Filter** – hides partners who married in, boyfriends or girlfriends, and the
+  stepfamily. You only see options that occur in your tree.
+- **Fit to screen** – shows the whole tree at a glance.
+
+From a contact's details, the family tree button takes you straight to that person.
+
+<img src={require('@site/static/img/en/tree-mobile.png').default} alt="Family tree on a phone" width="300" />
+
+*On a phone, the same tools sit in a compact bar above the tree.*
 
 :::tip
-Photos appear right inside the family tree nodes, so you can recognize people at
-a glance.
+Photos appear right in the family tree once you zoom in close enough.
 :::

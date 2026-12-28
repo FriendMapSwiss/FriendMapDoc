@@ -9,13 +9,13 @@ description: Konto anlegen, anmelden und FriendMap als App installieren.
 ## Konto anlegen
 
 1. Öffne [friendmap.ch](https://friendmap.ch) und wähle **Registrieren**.
-2. Gib deine **E-Mail-Adresse** ein. Du erhältst eine Nachricht mit einem
+2. Gib deinen **Namen** und deine **E-Mail-Adresse** ein. Du erhältst eine Nachricht mit einem
    **Aktivierungslink**.
 3. Über den Link legst du dein **Passwort** fest. Das Passwort braucht mindestens
    10 Zeichen und verschiedene Zeichenarten.
 
-![Registrierungsformular von FriendMap](/img/contacts-list.png)
-*Die Registrierung fragt nur die E-Mail-Adresse; das Passwort setzt du über den Link aus der E-Mail.*
+![Registrierungsformular von FriendMap](/img/register.png)
+*Die Registrierung fragt nur Name und E-Mail-Adresse; das Passwort setzt du über den Link aus der E-Mail.*
 
 Alternativ meldest du dich mit **Google** an – dann brauchst du kein eigenes Passwort.
 

@@ -14,7 +14,7 @@ numbers. You record **how people are connected**, see them on a
 FriendMap runs in your browser, can be installed as an app, and even works
 **offline**.
 
-![FriendMap dashboard with upcoming birthdays and dates](/img/dashboard.png)
+![FriendMap dashboard with upcoming birthdays and dates](/img/en/dashboard.png)
 *The dashboard greets you with upcoming birthdays, other dates, and a calendar.*
 
 ## What FriendMap can do
@@ -25,7 +25,7 @@ FriendMap runs in your browser, can be installed as an app, and even works
 - Show contacts with an address on a **map**.
 - Get reminders for **birthdays, anniversaries, name days**, and pet dates.
 - Optionally show **pets**, **zodiac signs**, and many other details.
-- **Share** groups with others, **release**, **copy**, or
+- **Share** groups with others, **copy**, or
   **transfer** contacts.
 - Import and export contacts as **vCard**, and find and merge duplicates.
 - Use everything **offline** and sync later.

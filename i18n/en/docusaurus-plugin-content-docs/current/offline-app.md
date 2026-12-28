@@ -8,7 +8,7 @@ description: Use FriendMap offline, sync, and install it as an Android app.
 
 FriendMap also works **without an internet connection** and syncs your changes later.
 
-![Sync page with offline readiness and pending changes](/img/sync.png)
+![Sync page with offline readiness and pending changes](/img/en/sync.png)
 *The Sync page shows offline readiness, pending changes, and the last sync.*
 
 ## Work offline
@@ -22,9 +22,10 @@ readiness.
 
 ## Offline limitations
 
-Some features need a connection – for example **sharing**, **releases**,
+Some features need a connection – for example **sharing**, **permissions**,
 **transfers**, the **relationships page**, and the **map** and **family tree** when
-loading for the first time. Changes to contacts made offline are applied
+loading for the first time. Offline, only parts of the map you have already viewed are
+available. Changes to contacts made offline are applied
 once you're online.
 
 ## After a long time offline

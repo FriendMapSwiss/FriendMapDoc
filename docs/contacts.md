@@ -9,7 +9,7 @@ description: Kontakte anlegen und bearbeiten – Namen, Kanäle, Adresse, Foto u
 Ein Kontakt ist eine Person in deinem Adressbuch. Du kannst beliebig viele Angaben
 erfassen – nur ein Name genügt zum Start.
 
-![Kontaktformular mit Name, Foto, Telefon und Adresse](/img/contact-detail.png)
+![Kontaktformular mit Name, Foto, Geschlecht und Abschnitten](/img/contact-form.png)
 *Das Kontaktformular ist in Abschnitte gegliedert; selten genutzte Abschnitte starten eingeklappt.*
 
 ## Einen Kontakt anlegen
@@ -38,6 +38,17 @@ noch ungespeicherte Änderungen bestehen.
 
 Beim Anlegen sind deine **Standard-Gruppen** schon vorausgewählt. Über Schalter
 legst du fest, in welchen [Gruppen](groups-sharing.md) der Kontakt ist.
+
+## Einen Kontakt ansehen
+
+Tippst du in der Liste auf eine Person, öffnet sich ihr Detail mit allen Angaben und
+Knöpfen für Anruf, E-Mail, Karte und Stammbaum.
+
+![Kontakt-Detail mit Telefon, Adresse, Geburtstag und Haustier](/img/contact-detail.png)
+*Das Detail zeigt alles auf einen Blick, je nach Einstellung auch das Sternzeichen.*
+
+**Verstorbene** stehen eingeklappt am Ende der Kontaktliste. In der Suche erscheinen
+sie immer.
 
 ## Doppelte Einträge vermeiden
 

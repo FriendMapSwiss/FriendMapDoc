@@ -8,7 +8,7 @@ description: Show contacts on the map, search, and create new contacts from a po
 
 All contacts with an **address** appear on the map.
 
-![Map with several contact markers](/img/map.png)
+![Map with several contact markers](/img/en/map.png)
 *Each marker shows the name; tap it to open the contact directly.*
 
 ## Find contacts
@@ -35,3 +35,10 @@ to create a new contact with the **address** of that point.
 In the contact form, you can **search** for the address, **tap** on the map,
 **drag** the marker, or use your **location**. FriendMap determines the
 coordinates automatically; you can also delete them.
+
+After an [import](import-export.md), FriendMap looks up new addresses slowly in the
+background, so people appear on the map one after another.
+
+## Map offline
+
+Without a connection, you only see parts of the map you have already viewed.

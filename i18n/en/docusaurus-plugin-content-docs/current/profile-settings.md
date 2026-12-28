@@ -6,9 +6,10 @@ description: Account, display, time zone, default groups, and personal settings.
 
 # Profile & settings
 
-Your profile is organized into tabs. Every setting is saved immediately.
+Your profile is organized into tabs. Settings under **Display** are saved immediately; for
+your account and notifications, use the save button.
 
-![Profile with the Account, Display, Notifications, and Security tabs](/img/profile-display.png)
+![Profile with the Account, Display, Notifications, and Security tabs](/img/en/profile-display.png)
 *Your profile brings together account, display, notifications, and security.*
 
 ## Account
@@ -16,7 +17,12 @@ Your profile is organized into tabs. Every setting is saved immediately.
 - Change your **name**.
 - Change your **email address** – for your security, the change is **confirmed twice**
   (using both the old and the new address).
-- Choose the **language** of the interface.
+- Choose the **language** of the interface. You can also change it at any time with the icon
+  at the top right. If you're signed in, FriendMap remembers it for all your devices.
+- **Delete your account** – see [Security](security.md).
+
+![Account tab with name, email, and language](/img/en/profile-account.png)
+*Name, email address, language, and default groups are on the Account tab.*
 
 ## Display
 
@@ -31,14 +37,14 @@ Your profile is organized into tabs. Every setting is saved immediately.
 
 ## Notifications
 
-Reminders and their time – see [Reminders](reminders-calendar.md).
+Reminders, their time, and the calendar subscription – see [Reminders](reminders-calendar.md).
 
 ## Default groups
 
-Choose which [groups](groups-sharing.md) new contacts are added to automatically.
+On the **Account** tab, choose which [groups](groups-sharing.md) new contacts are added to automatically.
 This selection applies only to you.
 
 ## Security
 
-Password, two-factor protection, passkeys, active sessions, and account deletion – see
+Password, two-factor protection, passkeys, and active sessions – see
 [Security](security.md).

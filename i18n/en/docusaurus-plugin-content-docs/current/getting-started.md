@@ -9,13 +9,13 @@ description: Create an account, sign in, and install FriendMap as an app.
 ## Create an account
 
 1. Open [friendmap.ch](https://friendmap.ch) and choose **Register**.
-2. Enter your **email address**. You'll receive a message with an
+2. Enter your **name** and **email address**. You'll receive a message with an
    **activation link**.
 3. Follow the link to set your **password**. The password needs at least
    10 characters and different types of characters.
 
-![FriendMap registration form](/img/contacts-list.png)
-*Registration only asks for your email address; you set the password using the link in the email.*
+![FriendMap registration form](/img/en/register.png)
+*Registration only asks for your name and email address; you set the password using the link in the email.*
 
 Alternatively, sign in with **Google** – then you don't need a separate password.
 

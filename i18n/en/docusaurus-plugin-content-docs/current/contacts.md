@@ -9,7 +9,7 @@ description: Create and edit contacts – names, contact details, address, photo
 A contact is a person in your address book. You can record as much information as
 you like – a name is all you need to get started.
 
-![Contact form with name, photo, phone, and address](/img/contact-detail.png)
+![Contact form with name, photo, gender, and sections](/img/en/contact-form.png)
 *The contact form is divided into sections; rarely used sections start collapsed.*
 
 ## Create a contact
@@ -38,6 +38,17 @@ there are still unsaved changes.
 
 When you create a contact, your **default groups** are already selected. Use the
 switches to choose which [groups](groups-sharing.md) the contact belongs to.
+
+## View a contact
+
+Tap a person in the list to open their details, with buttons for calling, email, the
+map, and the family tree.
+
+![Contact details with phone, address, birthday, and pet](/img/en/contact-detail.png)
+*The details show everything at a glance, including the zodiac sign if you turned it on.*
+
+**Deceased** people are collapsed at the end of the contact list. They always appear in
+search results.
 
 ## Avoid duplicate entries
 

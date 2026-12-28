@@ -35,3 +35,10 @@ legt einen neuen Kontakt an und übernimmt die **Adresse** dieses Punktes.
 Im Kontaktformular kannst du die Adresse **suchen**, auf die Karte **tippen**, die
 Markierung **ziehen** oder deinen **Standort** verwenden. FriendMap ermittelt die
 Koordinaten automatisch; du kannst sie auch löschen.
+
+Nach einem [Import](import-export.md) sucht FriendMap neue Adressen langsam im
+Hintergrund. Die Personen erscheinen deshalb nach und nach auf der Karte.
+
+## Karte offline
+
+Ohne Verbindung siehst du nur Kartenausschnitte, die du vorher schon angesehen hast.

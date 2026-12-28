@@ -8,7 +8,7 @@ description: Jahrestage, Haustiere, Namenstage, Sternzeichen und besondere Gebur
 
 Neben Geburtstagen kann ein Kontakt viele weitere Termine und Angaben tragen.
 
-![Kontakt-Detail mit Geburtstag, Jahrestag und Haustier](/img/contact-pets-zodiac.png)
+![Kontakt-Detail mit Geburtstag, Jahrestag und Haustier](/img/contact-detail.png)
 *Weitere Daten, Haustiere und – falls aktiviert – Namenstag und Sternzeichen erscheinen im Kontakt-Detail.*
 
 ## Weitere Daten

@@ -9,13 +9,13 @@ description: Find, compare, merge, and link duplicate contacts.
 FriendMap helps you keep things tidy: find, compare, and merge
 duplicate entries.
 
-![Side-by-side comparison of two duplicate contacts](/img/manage-quality.png)
+![Side-by-side comparison of two duplicate contacts](/img/en/manage-compare.png)
 *The comparison shows two contacts side by side; for each field, you choose which value to keep.*
 
 ## Find duplicates
 
 Under **Import/Export → Duplicates**, FriendMap compares your visible contacts
-based on all their **phone numbers and email addresses** and forms groups of possible
+based on their **names, phone numbers, and email addresses** and forms groups of possible
 duplicates, each with a **reason for the match**. Pairs you have already **ignored** or
 **linked** are left out.
 
@@ -38,3 +38,6 @@ the information from the linked entries and names the source.
 
 Under **Import/Export → Data quality**, FriendMap checks your own contacts for
 incomplete or unusual information so you can fill in the gaps.
+
+![Data quality with hints about missing information](/img/en/manage-quality.png)
+*Click a name to open the form.*

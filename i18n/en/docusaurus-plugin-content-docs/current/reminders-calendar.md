@@ -8,7 +8,7 @@ description: Get reminders for birthdays and dates, use push notifications, and 
 
 FriendMap reminds you of birthdays, other dates, and pet dates.
 
-![Notification settings with reminder time](/img/profile-notifications.png)
+![Notification settings with reminder time](/img/en/profile-notifications.png)
 *Under Profile → Notifications, you decide what you're reminded of and when.*
 
 ## Set up reminders
@@ -17,7 +17,7 @@ Under **Profile → Notifications**, turn on reminders and choose:
 
 - **what** you're reminded of – birthdays, other dates, name days, pet birthdays,
 - the **time** of the reminder (in your time zone),
-- optional **days in advance**, so you know in good time.
+- for birthdays, optional **days in advance** (1, 7, or 30), so you know in good time.
 
 The first time you turn reminders on, FriendMap asks for permission to send notifications.
 
@@ -43,7 +43,7 @@ explicitly turn this on in your profile. The age is shown as "would have turned 
 
 ## Subscribe to the calendar
 
-Under **Profile → Security/Calendar**, you can create a **calendar link (ICS)**
+Under **Profile → Notifications**, you can create a **calendar link (ICS)**
 and subscribe to it in your calendar app. Birthdays and your chosen categories then
 appear right in your calendar. The link is secret – only share it if you
 really want to share the calendar, and revoke it if necessary.

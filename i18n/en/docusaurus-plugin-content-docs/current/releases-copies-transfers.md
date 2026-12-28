@@ -1,29 +1,35 @@
 ---
 id: releases-copies-transfers
-title: Releases, copies & transfers
-description: Release, copy, or transfer contacts that involve another person.
+title: Permissions, copies & transfers
+description: Give permission for, copy, or transfer contacts that involve another person.
 ---
 
-# Releases, copies & transfers
+# Permissions, copies & transfers
 
 When several people work together, contacts belong to different owners.
 FriendMap has clear rules about who can do what.
 
-![Release requests and copy notices on the group page](/img/group-members.png)
-*Release requests and notices about copies appear on the group page.*
+![Permission requests and copy notices on the group page](/img/en/releases.png)
+*Permission requests and notices about copies appear on the group page.*
 
-## Releases
+## Permissions
 
 **Someone else's contact** can only be added to a group its owner doesn't own
 with the **owner's consent**.
 
-1. You request a release; the owner receives a **request**.
+1. You request permission; the owner receives a **request**.
 2. The owner decides and sets the **type of access**:
    - **View** – the group can only see the contact.
    - **Edit** – the group can also edit it.
 3. After a **rejection**, the contact is blocked for 7 days.
 
 Only the owner can still delete the contact.
+
+If several permissions are missing after an [import](import-export.md), you can request them
+all with **one button**.
+
+Under **My contacts in other people’s groups**, you can see which
+groups your contacts are in. There you can change the access or take a contact out again.
 
 ## Copies
 
