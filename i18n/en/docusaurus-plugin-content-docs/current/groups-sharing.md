@@ -9,7 +9,7 @@ description: Organize contacts into groups and share them with others.
 Groups organize your contacts – and they are what you can **share**
 with others.
 
-![Group details with member list and sharing panel](/img/placeholder.svg)
+![Group details with member list and sharing panel](/img/group-share.png)
 *A group shows its members and – on the "Share" tab – who it is shared with.*
 
 ## Manage groups

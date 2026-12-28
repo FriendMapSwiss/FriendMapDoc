@@ -9,7 +9,7 @@ description: Kontakte aus vCard oder dem Telefonbuch importieren und als vCard e
 Du kannst Kontakte aus anderen Quellen übernehmen und deine Kontakte wieder
 ausgeben.
 
-![Import-Vorschau mit Auswahl der zu übernehmenden Kontakte](/img/placeholder.svg)
+![Import-Vorschau mit Auswahl der zu übernehmenden Kontakte](/img/manage-export.png)
 *Die Import-Vorschau zeigt je Kontakt, was übernommen oder zusammengeführt wird.*
 
 ## Importieren

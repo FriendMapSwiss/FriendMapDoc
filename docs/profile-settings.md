@@ -8,7 +8,7 @@ description: Konto, Anzeige, Zeitzone, Standard-Gruppen und persönliche Einstel
 
 Dein Profil ist in Reiter gegliedert. Jede Einstellung speichert sofort.
 
-![Profil mit den Reitern Konto, Anzeige, Benachrichtigungen und Sicherheit](/img/placeholder.svg)
+![Profil mit den Reitern Konto, Anzeige, Benachrichtigungen und Sicherheit](/img/profile-display.png)
 *Das Profil bündelt Konto, Anzeige, Benachrichtigungen und Sicherheit.*
 
 ## Konto

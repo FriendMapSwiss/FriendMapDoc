@@ -9,7 +9,7 @@ description: Connect people, manage relationship types, and explore the family t
 FriendMap records **how people are connected** and shows this as a
 family tree.
 
-![Family tree with several generations](/img/placeholder.svg)
+![Family tree with several generations](/img/tree.png)
 *The family tree shows generations and connections; you can move any person to the center.*
 
 ## Add relationships

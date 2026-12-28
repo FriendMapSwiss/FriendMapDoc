@@ -9,7 +9,7 @@ description: Kontakte anlegen und bearbeiten – Namen, Kanäle, Adresse, Foto u
 Ein Kontakt ist eine Person in deinem Adressbuch. Du kannst beliebig viele Angaben
 erfassen – nur ein Name genügt zum Start.
 
-![Kontaktformular mit Name, Foto, Telefon und Adresse](/img/placeholder.svg)
+![Kontaktformular mit Name, Foto, Telefon und Adresse](/img/contact-detail.png)
 *Das Kontaktformular ist in Abschnitte gegliedert; selten genutzte Abschnitte starten eingeklappt.*
 
 ## Einen Kontakt anlegen

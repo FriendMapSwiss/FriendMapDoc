@@ -9,7 +9,7 @@ description: Kontakte in Gruppen ordnen und mit anderen teilen.
 Gruppen ordnen deine Kontakte – und sind die Einheit, die du mit anderen **teilen**
 kannst.
 
-![Gruppen-Detail mit Mitgliederliste und Teilen-Panel](/img/placeholder.svg)
+![Gruppen-Detail mit Mitgliederliste und Teilen-Panel](/img/group-share.png)
 *Eine Gruppe zeigt ihre Mitglieder und – im Reiter „Teilen" – mit wem sie geteilt ist.*
 
 ## Gruppen verwalten

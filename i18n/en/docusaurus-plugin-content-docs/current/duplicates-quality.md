@@ -9,7 +9,7 @@ description: Find, compare, merge, and link duplicate contacts.
 FriendMap helps you keep things tidy: find, compare, and merge
 duplicate entries.
 
-![Side-by-side comparison of two duplicate contacts](/img/placeholder.svg)
+![Side-by-side comparison of two duplicate contacts](/img/manage-quality.png)
 *The comparison shows two contacts side by side; for each field, you choose which value to keep.*
 
 ## Find duplicates

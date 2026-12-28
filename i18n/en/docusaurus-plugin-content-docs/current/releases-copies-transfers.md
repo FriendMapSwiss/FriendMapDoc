@@ -9,7 +9,7 @@ description: Release, copy, or transfer contacts that involve another person.
 When several people work together, contacts belong to different owners.
 FriendMap has clear rules about who can do what.
 
-![Release requests and copy notices on the group page](/img/placeholder.svg)
+![Release requests and copy notices on the group page](/img/group-members.png)
 *Release requests and notices about copies appear on the group page.*
 
 ## Releases

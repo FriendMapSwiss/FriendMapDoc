@@ -8,7 +8,7 @@ description: Passwort, Zwei-Faktor-Schutz, Passkeys, Sitzungen und Konto lösche
 
 FriendMap schützt deine Daten. Unter **Profil → Sicherheit** verwaltest du alles.
 
-![Sicherheits-Einstellungen mit Zwei-Faktor und Sitzungen](/img/placeholder.svg)
+![Sicherheits-Einstellungen mit Zwei-Faktor und Sitzungen](/img/profile-security.png)
 *Unter Sicherheit findest du Passwort, Zwei-Faktor-Schutz, Passkeys und deine Sitzungen.*
 
 ## Passwort

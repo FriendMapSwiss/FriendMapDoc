@@ -19,7 +19,7 @@ Die Suche findet Kontakte nach vielen Angaben gleichzeitig:
 Mehrere Wörter werden **kombiniert** (alle müssen passen). Verknüpfte Personen
 erscheinen nur **einmal**. Die Suche funktioniert auch offline.
 
-![Kontaktliste mit Suchfeld und Treffern](/img/placeholder.svg)
+![Kontaktliste mit Suchfeld und Treffern](/img/dashboard.png)
 *Die Suche durchsucht Namen, Adresse, Kanäle, Notizen und Haustiere zugleich.*
 
 ## Dashboard

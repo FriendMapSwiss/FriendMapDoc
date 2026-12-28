@@ -14,7 +14,7 @@ numbers. You record **how people are connected**, see them on a
 FriendMap runs in your browser, can be installed as an app, and even works
 **offline**.
 
-![FriendMap dashboard with upcoming birthdays and dates](/img/placeholder.svg)
+![FriendMap dashboard with upcoming birthdays and dates](/img/dashboard.png)
 *The dashboard greets you with upcoming birthdays, other dates, and a calendar.*
 
 ## What FriendMap can do

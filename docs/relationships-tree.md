@@ -9,7 +9,7 @@ description: Personen verbinden, Beziehungstypen pflegen und den Stammbaum erkun
 FriendMap hält fest, **wie Menschen zueinander gehören**, und zeigt das als
 Stammbaum.
 
-![Stammbaum mit mehreren Generationen](/img/placeholder.svg)
+![Stammbaum mit mehreren Generationen](/img/tree.png)
 *Der Stammbaum zeigt Generationen und Verbindungen; eine Person lässt sich in den Mittelpunkt rücken.*
 
 ## Beziehungen erfassen

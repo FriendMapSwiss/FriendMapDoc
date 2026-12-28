@@ -8,7 +8,7 @@ description: Account, display, time zone, default groups, and personal settings.
 
 Your profile is organized into tabs. Every setting is saved immediately.
 
-![Profile with the Account, Display, Notifications, and Security tabs](/img/placeholder.svg)
+![Profile with the Account, Display, Notifications, and Security tabs](/img/profile-display.png)
 *Your profile brings together account, display, notifications, and security.*
 
 ## Account

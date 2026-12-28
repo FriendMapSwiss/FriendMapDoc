@@ -14,7 +14,7 @@ description: Create an account, sign in, and install FriendMap as an app.
 3. Follow the link to set your **password**. The password needs at least
    10 characters and different types of characters.
 
-![FriendMap registration form](/img/placeholder.svg)
+![FriendMap registration form](/img/contacts-list.png)
 *Registration only asks for your email address; you set the password using the link in the email.*
 
 Alternatively, sign in with **Google** – then you don't need a separate password.

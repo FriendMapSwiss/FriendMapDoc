@@ -9,7 +9,7 @@ description: Doppelte Kontakte finden, vergleichen, zusammenführen und verknüp
 FriendMap hilft, Ordnung zu halten: doppelte Einträge finden, vergleichen und
 zusammenführen.
 
-![Duplikat-Vergleich zweier Kontakte nebeneinander](/img/placeholder.svg)
+![Duplikat-Vergleich zweier Kontakte nebeneinander](/img/manage-quality.png)
 *Der Vergleich stellt zwei Kontakte gegenüber; du wählst je Feld, welcher Wert bleibt.*
 
 ## Duplikate finden

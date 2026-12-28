@@ -19,7 +19,7 @@ Search finds contacts by many details at once:
 Multiple words are **combined** (all of them must match). Linked people
 appear only **once**. Search also works offline.
 
-![Contact list with search field and results](/img/placeholder.svg)
+![Contact list with search field and results](/img/dashboard.png)
 *Search covers names, addresses, phone numbers, email addresses, notes, and pets at the same time.*
 
 ## Dashboard

@@ -9,7 +9,7 @@ description: Create and edit contacts – names, contact details, address, photo
 A contact is a person in your address book. You can record as much information as
 you like – a name is all you need to get started.
 
-![Contact form with name, photo, phone, and address](/img/placeholder.svg)
+![Contact form with name, photo, phone, and address](/img/contact-detail.png)
 *The contact form is divided into sections; rarely used sections start collapsed.*
 
 ## Create a contact

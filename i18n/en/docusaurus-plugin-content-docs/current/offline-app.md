@@ -8,7 +8,7 @@ description: Use FriendMap offline, sync, and install it as an Android app.
 
 FriendMap also works **without an internet connection** and syncs your changes later.
 
-![Sync page with offline readiness and pending changes](/img/placeholder.svg)
+![Sync page with offline readiness and pending changes](/img/sync.png)
 *The Sync page shows offline readiness, pending changes, and the last sync.*
 
 ## Work offline

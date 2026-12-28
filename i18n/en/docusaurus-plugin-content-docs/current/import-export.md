@@ -9,7 +9,7 @@ description: Import contacts from vCard or your phone's contacts and export them
 You can bring in contacts from other sources and export your contacts
 again.
 
-![Import preview with a selection of contacts to import](/img/placeholder.svg)
+![Import preview with a selection of contacts to import](/img/manage-export.png)
 *The import preview shows for each contact what will be imported or merged.*
 
 ## Import

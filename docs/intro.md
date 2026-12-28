@@ -13,7 +13,7 @@ Nummern. Du hältst fest, **wie Menschen zueinander gehören**, siehst sie auf e
 erinnert und kannst ausgewählte Gruppen mit anderen **teilen**. FriendMap läuft im
 Browser, lässt sich als App installieren und funktioniert auch **offline**.
 
-![FriendMap-Dashboard mit anstehenden Geburtstagen und Terminen](/img/placeholder.svg)
+![FriendMap-Dashboard mit anstehenden Geburtstagen und Terminen](/img/dashboard.png)
 *Das Dashboard begrüsst dich mit anstehenden Geburtstagen, weiteren Daten und einem Kalender.*
 
 ## Das kann FriendMap
