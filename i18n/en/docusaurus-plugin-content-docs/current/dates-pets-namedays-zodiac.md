@@ -9,7 +9,7 @@ description: Anniversaries, pets, name days, zodiac signs, and milestone birthda
 Besides birthdays, a contact can have many other dates and details.
 
 ![Contact details with birthday, anniversary, and pet](/img/en/contact-detail.png)
-*Other dates, pets, and – if enabled – name day and zodiac sign appear in the contact details.*
+*Other dates, pets, the zodiac sign, and – if enabled – the name day appear in the contact details.*
 
 ## Other dates
 
@@ -38,8 +38,8 @@ priority. Name days have their own reminder under
 
 ## Zodiac signs
 
-Also optional (**Profile → Display → More info**), you can show two signs
-separately:
+The contact details show two signs. If you don't want to see them, turn them off
+separately under **Profile → Display**:
 
 - **Zodiac sign** (Western) – based on the month and day of birth.
 - **Chinese zodiac** – based on the year of birth.

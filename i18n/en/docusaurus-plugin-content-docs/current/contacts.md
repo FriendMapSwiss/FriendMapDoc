@@ -45,7 +45,7 @@ Tap a person in the list to open their details, with buttons for calling, email,
 map, and the family tree.
 
 ![Contact details with phone, address, birthday, and pet](/img/en/contact-detail.png)
-*The details show everything at a glance, including the zodiac sign if you turned it on.*
+*The details show everything at a glance, including the zodiac sign.*
 
 **Deceased** people are collapsed at the end of the contact list. They always appear in
 search results.

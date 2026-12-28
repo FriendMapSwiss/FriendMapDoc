@@ -28,7 +28,7 @@ your account and notifications, use the save button.
 
 - **Dashboard** – order and visibility of the sections.
 - Show or hide **name days**.
-- **More info** – show **zodiac sign** and **Chinese zodiac**
+- **More info** – show or hide **zodiac sign** and **Chinese zodiac**
   individually (see [Other dates …](dates-pets-namedays-zodiac.md)).
 - **Theme** – light, dark, or automatic (follows your device).
 - **Start page** – Dashboard, Contacts, or Map.

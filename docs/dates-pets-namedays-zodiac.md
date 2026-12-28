@@ -9,7 +9,7 @@ description: Jahrestage, Haustiere, Namenstage, Sternzeichen und besondere Gebur
 Neben Geburtstagen kann ein Kontakt viele weitere Termine und Angaben tragen.
 
 ![Kontakt-Detail mit Geburtstag, Jahrestag und Haustier](/img/contact-detail.png)
-*Weitere Daten, Haustiere und – falls aktiviert – Namenstag und Sternzeichen erscheinen im Kontakt-Detail.*
+*Weitere Daten, Haustiere, das Sternzeichen und – falls aktiviert – Namenstag erscheinen im Kontakt-Detail.*
 
 ## Weitere Daten
 
@@ -39,8 +39,8 @@ Vorrang. Für Namenstage gibt es eine eigene Erinnerung unter
 
 ## Sternzeichen
 
-Ebenfalls optional (**Profil → Anzeige → Weitere Infos**) kannst du zwei Zeichen
-getrennt einblenden:
+Im Kontakt-Detail siehst du zwei Zeichen. Möchtest du sie nicht sehen, schaltest du sie
+unter **Profil → Anzeige → Weitere Infos** einzeln aus:
 
 - **Sternzeichen** (westlich) – aus Monat und Tag des Geburtstags.
 - **Chinesisches Tierkreiszeichen** – aus dem Geburtsjahr.

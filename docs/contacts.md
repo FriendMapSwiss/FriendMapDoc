@@ -45,7 +45,7 @@ Tippst du in der Liste auf eine Person, öffnet sich ihr Detail mit allen Angabe
 Knöpfen für Anruf, E-Mail, Karte und Stammbaum.
 
 ![Kontakt-Detail mit Telefon, Adresse, Geburtstag und Haustier](/img/contact-detail.png)
-*Das Detail zeigt alles auf einen Blick, je nach Einstellung auch das Sternzeichen.*
+*Das Detail zeigt alles auf einen Blick, auch das Sternzeichen.*
 
 **Verstorbene** stehen eingeklappt am Ende der Kontaktliste. In der Suche erscheinen
 sie immer.

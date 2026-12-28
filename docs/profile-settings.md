@@ -29,7 +29,7 @@ bei Konto und Benachrichtigungen tippst du auf **Speichern**.
 - **Dashboard** – Reihenfolge und Sichtbarkeit der Bereiche.
 - **Namenstage** ein-/ausblenden.
 - **Weitere Infos** – **Sternzeichen** und **chinesisches Tierkreiszeichen** je
-  einzeln einblenden (siehe [Weitere Daten …](dates-pets-namedays-zodiac.md)).
+  einzeln ein- oder ausblenden (siehe [Weitere Daten …](dates-pets-namedays-zodiac.md)).
 - **Thema** – Hell, Dunkel oder automatisch (nach Gerät).
 - **Startseite** – Dashboard, Kontakte oder Karte.
 - **Zeitzone** – bestimmt, was als „heute" und „morgen" gilt. FriendMap erkennt sie
