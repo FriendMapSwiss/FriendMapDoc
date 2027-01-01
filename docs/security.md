@@ -49,7 +49,5 @@ Die Löschung ist endgültig und wird mit deinem Passwort bestätigt (bei
 Google-Konten ohne Passwortfeld).
 
 :::note
-Für die App verlangt Google einen öffentlichen Lösch-Weg: Er ist unter
-`friendmap.ch/delete-account` erreichbar und beschreibt die Löschung in der App und
-per E-Mail.
+[So beantragst du die Kontolöschung per E-Mail](https://friendmap.ch/delete-account)
 :::

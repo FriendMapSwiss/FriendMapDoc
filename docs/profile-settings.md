@@ -21,9 +21,6 @@ bei Konto und Benachrichtigungen tippst du auf **Speichern**.
   Bist du angemeldet, merkt sich FriendMap die Wahl für alle deine Geräte.
 - **Konto löschen** – siehe [Sicherheit](security.md).
 
-![Reiter Konto mit Name, E-Mail und Sprache](/img/profile-account.png)
-*Name, E-Mail-Adresse, Sprache und Standard-Gruppen stehen im Reiter Konto.*
-
 ## Anzeige
 
 - **Dashboard** – Reihenfolge und Sichtbarkeit der Bereiche.

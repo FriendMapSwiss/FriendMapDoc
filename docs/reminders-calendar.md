@@ -23,8 +23,7 @@ Beim ersten Aktivieren fragt FriendMap nach der Erlaubnis für Benachrichtigunge
 
 ## Push-Benachrichtigungen
 
-Mit erteilter Erlaubnis bekommst du **Push-Benachrichtigungen** – in der Web-App und
-in der Android-App. Meldest du dich ab, beendest eine Sitzung oder wechselst das
+Mit erteilter Erlaubnis bekommst du **Push-Benachrichtigungen** im Browser. Meldest du dich ab, beendest eine Sitzung oder wechselst das
 Passwort, wird die Push-Anmeldung des Geräts entfernt.
 
 ## Stummschalten

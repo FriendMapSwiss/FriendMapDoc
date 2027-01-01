@@ -49,7 +49,5 @@ Deletion is permanent and is confirmed with your password (Google accounts
 have no password field).
 
 :::note
-Google requires a public way to delete accounts for the app: It's available at
-`friendmap.ch/delete-account` and describes how to delete your account in the app and
-by email.
+[How to request account deletion by email](https://friendmap.ch/delete-account)
 :::

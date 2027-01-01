@@ -1,7 +1,7 @@
 ---
 id: getting-started
 title: Getting started
-description: Create an account, sign in, and install FriendMap as an app.
+description: Create an account, sign in and add your first contact.
 ---
 
 # Getting started
@@ -26,16 +26,13 @@ method, FriendMap also sends you a **6-digit code by email**,
 which you enter when signing in. With a TOTP app or a passkey, you don't need the email code.
 Learn more under [Security](security.md).
 
-## Install FriendMap as an app
+## Add your first contact
 
-FriendMap is a **web app** and can be installed like a regular app:
+1. Choose **Contacts → New**.
+2. Enter a name. Add a birthday if you want a reminder.
+3. Save the contact using the bar at the bottom.
 
-- **Android:** Download the app from [friendmap.ch/app](https://friendmap.ch/app).
-- **Browser (PWA):** Use your browser's menu to add FriendMap to your
-  home screen or install it as an app.
-
-The app shows the same content as the website and can also access your
-device's address book and reminders.
+You can [add more details](contacts.md) later or [import contacts](import-export.md).
 
 ## Choose your start page
 

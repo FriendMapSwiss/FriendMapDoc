@@ -1,7 +1,7 @@
 ---
 id: getting-started
 title: Erste Schritte
-description: Konto anlegen, anmelden und FriendMap als App installieren.
+description: Konto anlegen, anmelden und den ersten Kontakt erfassen.
 ---
 
 # Erste Schritte
@@ -26,16 +26,13 @@ eingerichtet, schickt dir FriendMap zusätzlich einen **6-stelligen Code per E-M
 den du beim Login eingibst. Mit TOTP-App oder Passkey entfällt der E-Mail-Code.
 Mehr dazu unter [Sicherheit](security.md).
 
-## FriendMap als App installieren
+## Den ersten Kontakt erfassen
 
-FriendMap ist eine **Web-App** und lässt sich wie eine normale App installieren:
+1. Wähle **Kontakte → Neu**.
+2. Gib einen Namen ein. Wenn du an den Geburtstag erinnert werden möchtest, trage ihn gleich ein.
+3. Wähle unten in der Leiste **Speichern**.
 
-- **Android:** Lade die App über die Seite [friendmap.ch/app](https://friendmap.ch/app).
-- **Browser (PWA):** Über das Menü deines Browsers kannst du FriendMap zum
-  Startbildschirm bzw. als App hinzufügen.
-
-Die App zeigt dieselben Inhalte wie die Website und kann zusätzlich auf dein
-Adressbuch und Erinnerungen am Gerät zugreifen.
+Du kannst später [weitere Angaben ergänzen](contacts.md) oder [Kontakte importieren](import-export.md).
 
 ## Startseite wählen
 

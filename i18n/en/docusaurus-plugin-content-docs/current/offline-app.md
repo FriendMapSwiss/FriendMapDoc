@@ -1,17 +1,19 @@
 ---
 id: offline-app
-title: Offline & app
-description: Use FriendMap offline, sync, and install it as an Android app.
+title: Working offline
+description: Edit contacts offline and check when changes have synced.
 ---
 
-# Offline & app
+# Working offline
 
 FriendMap also works **without an internet connection** and syncs your changes later.
 
 ![Sync page with offline readiness and pending changes](/img/en/sync.png)
 *The Sync page shows offline readiness, pending changes, and the last sync.*
 
-## Work offline
+## Before you go offline
+
+Open **Sync** and check that your contacts are available offline.
 
 Your contacts are also stored **locally on your device**. Without a connection, you can
 still search, view, create, and edit contacts. As soon as you're back online,
@@ -34,18 +36,3 @@ For security reasons, FriendMap automatically signs you out after **a long time 
 syncing** and removes the local data from the device. Offline changes that haven't
 been synced yet are lost, so be sure to sync
 regularly. Every successful sign-in restarts this period.
-
-## The Android app
-
-The app loads the same web app and also offers:
-
-- access to your **phone contacts** (import/export),
-- **reminders** on your device,
-- your **location** for addresses,
-- sign-in with a **passkey**.
-
-You can find the app at [friendmap.ch/app](https://friendmap.ch/app).
-
-:::note
-The app doesn't save any contacts to Google backup – your data stays in FriendMap.
-:::

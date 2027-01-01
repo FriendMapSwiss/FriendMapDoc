@@ -1,7 +1,7 @@
 ---
 id: import-export
 title: Import & Export
-description: Kontakte aus vCard oder dem Telefonbuch importieren und als vCard exportieren.
+description: Kontakte als vCard importieren und exportieren.
 ---
 
 # Import & Export
@@ -14,11 +14,9 @@ ausgeben.
 
 ## Importieren
 
-FriendMap versteht **vCard-Dateien** (.vcf) und – in der App – das **Telefonbuch**
-des Geräts.
+Exportiere deine Kontakte im bisherigen Adressbuch als **vCard-Datei** (.vcf).
 
-1. Öffne **Kontakte → Import / Export / Duplikate → Importieren** und wähle die Datei
-   oder die Gerätekontakte.
+1. Öffne **Kontakte → Import / Export / Duplikate → Importieren** und wähle die Datei.
 2. Wähle oben, in welche **Gruppen** neue Kontakte kommen.
 3. Kreuze in der **Vorschau** die Personen an, die du übernehmen willst. Mit den
    Filtern **Neu**, **Geändert** und **Unverändert** behältst du die Übersicht.
@@ -88,11 +86,7 @@ Im Reiter **Exportieren** gibst du Kontakte als **vCard** aus – wahlweise **ei
 Gruppe** oder alle. Exportiert werden Namen, Kanäle mit Bezeichnungen, Adresse,
 Geburtstag, weitere Daten, Haustiere, Beziehungen und Foto.
 
-![Export als vCard-Datei](/img/manage-export.png)
 *Die vCard eignet sich auch als Sicherungskopie.*
-
-In der App öffnet sich beim Export der **Teilen-Dialog** des Geräts, sodass du die
-Datei direkt weitergeben oder speichern kannst.
 
 :::tip
 Bei Personen ohne Geburtsjahr nutzt FriendMap nur Monat und Tag – so bleibt der

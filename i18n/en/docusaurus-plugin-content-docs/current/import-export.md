@@ -1,7 +1,7 @@
 ---
 id: import-export
 title: Import & export
-description: Import contacts from vCard or your phone's contacts and export them as vCard.
+description: Import and export contacts using vCard files.
 ---
 
 # Import & export
@@ -14,10 +14,9 @@ again.
 
 ## Import
 
-FriendMap reads **vCard files** (.vcf) and – in the app – your device's
-**phone contacts**.
+Export your contacts from your other address book as a **vCard file** (.vcf).
 
-1. Open the import page under **Contacts** and choose the file or your device's contacts.
+1. Open the import page under **Contacts** and choose the file.
 2. At the top, choose which **groups** new contacts are added to.
 3. In the **preview**, tick the people you want to import. The filters for new, changed,
    and unchanged people help you keep track.
@@ -84,11 +83,7 @@ Use the **Export** tab to export contacts as **vCard** – either **one
 group** or all of them. The export includes names, phone numbers and email addresses with their labels, address,
 birthday, other dates, pets, relationships, and photo.
 
-![Export as a vCard file](/img/en/manage-export.png)
 *The vCard also works as a backup.*
-
-In the app, exporting opens your device's **share dialog**, so you can pass the
-file on or save it right away.
 
 :::tip
 For people without a birth year, FriendMap uses only the month and day. That keeps the

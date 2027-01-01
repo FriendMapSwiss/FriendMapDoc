@@ -36,7 +36,6 @@ const config = {
         docs: {
           routeBasePath: '/',
           sidebarPath: require.resolve('./sidebars.js'),
-          editUrl: 'https://github.com/FriendMapSwiss/FriendMapDoc/tree/main/',
         },
         blog: false,
         theme: { customCss: require.resolve('./src/css/custom.css') },
@@ -72,7 +71,6 @@ const config = {
           { to: '/relationships-tree', label: 'Stammbaum', position: 'left' },
           { type: 'localeDropdown', position: 'right' },
           { href: 'https://friendmap.ch', label: 'friendmap.ch', position: 'right' },
-          { href: 'https://github.com/FriendMapSwiss/FriendMapDoc', label: 'GitHub', position: 'right' },
         ],
       },
       footer: {
@@ -81,8 +79,7 @@ const config = {
           {
             title: 'FriendMap',
             items: [
-              { label: 'Zur App', href: 'https://friendmap.ch' },
-              { label: 'App herunterladen', href: 'https://friendmap.ch/app' },
+              { label: 'FriendMap öffnen', href: 'https://friendmap.ch' },
             ],
           },
           {

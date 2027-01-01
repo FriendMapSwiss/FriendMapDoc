@@ -23,8 +23,7 @@ The first time you turn reminders on, FriendMap asks for permission to send noti
 
 ## Push notifications
 
-Once you've given permission, you get **push notifications** – in the web app and
-in the Android app. If you sign out, end a session, or change your
+Once you've given permission, you get **push notifications** in your browser. If you sign out, end a session, or change your
 password, the device's push registration is removed.
 
 ## Muting

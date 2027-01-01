@@ -25,7 +25,6 @@ When you share a group, the other person gets a **role**:
 
 - **View** – can only view the group.
 - **Edit** – can edit the group's contacts.
-- **Admin** – can also manage the group and share it further.
 - **Own contacts only** – sees and manages only their **own** contacts in the group,
   not other people's members.
 
@@ -53,8 +52,7 @@ An invitation link works for **one person** or for **up to 5, 10, or 20 people**
 shows how many have already joined. The link stops working after **7 days** or once all
 places are taken. You can also revoke it at any time.
 
-Anyone who has the link gets into the group, so only share it with people you trust. A link
-for several people can't grant admin rights.
+Anyone who has the link gets into the group, so only share it with people you trust.
 :::
 
 ## Public preview

@@ -25,7 +25,6 @@ Teilst du eine Gruppe, erhält die andere Person eine **Rolle**:
 
 - **Betrachten** – darf die Gruppe nur ansehen.
 - **Bearbeiten** – darf Kontakte der Gruppe bearbeiten.
-- **Admin** – darf zusätzlich die Gruppe verwalten und weiterteilen.
 - **Nur eigene Kontakte** – sieht und pflegt in der Gruppe ausschliesslich die
   **eigenen** Kontakte, keine fremden Mitglieder.
 
@@ -55,7 +54,7 @@ Plätze vergeben sind, funktioniert der Link nicht mehr. Du kannst ihn auch jede
 widerrufen.
 
 Wer den Link hat, kommt in die Gruppe. Gib ihn deshalb nur an Personen weiter, denen du
-vertraust. Admin-Rechte lassen sich nicht über einen Link für mehrere Personen vergeben.
+vertraust.
 :::
 
 ## Öffentliche Vorschau

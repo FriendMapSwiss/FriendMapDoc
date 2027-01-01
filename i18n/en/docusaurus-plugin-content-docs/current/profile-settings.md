@@ -21,9 +21,6 @@ your account and notifications, use the save button.
   at the top right. If you're signed in, FriendMap remembers it for all your devices.
 - **Delete your account** – see [Security](security.md).
 
-![Account tab with name, email, and language](/img/en/profile-account.png)
-*Name, email address, language, and default groups are on the Account tab.*
-
 ## Display
 
 - **Dashboard** – order and visibility of the sections.

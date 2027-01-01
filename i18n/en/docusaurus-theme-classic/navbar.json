@@ -18,9 +18,5 @@
   "item.label.friendmap.ch": {
     "message": "friendmap.ch",
     "description": "Navbar item with label friendmap.ch"
-  },
-  "item.label.GitHub": {
-    "message": "GitHub",
-    "description": "Navbar item with label GitHub"
   }
 }
