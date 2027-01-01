@@ -14,7 +14,7 @@ description: Create an account, sign in and add your first contact.
 3. Follow the link to set your **password**. The password needs at least
    10 characters and different types of characters.
 
-![FriendMap registration form](/img/en/register.png)
+![FriendMap registration form](../../../../static/img/en/register.png)
 *Registration only asks for your name and email address; you set the password using the link in the email.*
 
 Alternatively, sign in with **Google** – then you don't need a separate password.

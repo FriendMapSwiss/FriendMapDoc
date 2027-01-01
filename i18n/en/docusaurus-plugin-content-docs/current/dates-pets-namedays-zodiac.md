@@ -8,7 +8,7 @@ description: Anniversaries, pets, name days, zodiac signs, and milestone birthda
 
 Besides birthdays, a contact can have many other dates and details.
 
-![Contact details with birthday, anniversary, and pet](/img/en/contact-detail.png)
+![Contact details with birthday, anniversary, and pet](../../../../static/img/en/contact-detail.png)
 *Other dates, pets, the zodiac sign, and – if enabled – the name day appear in the contact details.*
 
 ## Other dates

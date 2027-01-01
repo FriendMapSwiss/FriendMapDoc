@@ -8,7 +8,7 @@ description: Password, two-factor protection, passkeys, sessions, and account de
 
 FriendMap protects your data. You manage everything under **Profile → Security**.
 
-![Security settings with two-factor protection and sessions](/img/en/profile-security.png)
+![Security settings with two-factor protection and sessions](../../../../static/img/en/profile-security.png)
 *Under Security, you'll find your password, two-factor protection, passkeys, and your sessions.*
 
 ## Password

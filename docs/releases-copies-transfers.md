@@ -9,7 +9,7 @@ description: Fremde Kontakte freigeben, kopieren oder an eine andere Person übe
 Wenn mehrere Menschen zusammenarbeiten, gehören Kontakte verschiedenen Besitzern.
 FriendMap regelt klar, wer was darf.
 
-![Freigabe-Anfragen und Kopier-Hinweise auf der Gruppenseite](/img/releases.png)
+![Freigabe-Anfragen und Kopier-Hinweise auf der Gruppenseite](../static/img/releases.png)
 *Freigabe-Anfragen und Hinweise auf Kopien erscheinen auf der Gruppenseite.*
 
 ## Freigaben

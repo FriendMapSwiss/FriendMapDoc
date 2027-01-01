@@ -8,7 +8,7 @@ description: Show contacts on the map, search, and create new contacts from a po
 
 All contacts with an **address** appear on the map.
 
-![Map with several contact markers](/img/en/map.png)
+![Map with several contact markers](../../../../static/img/en/map.png)
 *Each marker shows the name; tap it to open the contact directly.*
 
 ## Find contacts

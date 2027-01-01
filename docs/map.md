@@ -8,7 +8,7 @@ description: Kontakte auf der Karte anzeigen, suchen und neue Kontakte vom Karte
 
 Alle Kontakte mit einer **Adresse** erscheinen auf der Karte.
 
-![Karte mit mehreren Kontakt-Markierungen](/img/map.png)
+![Karte mit mehreren Kontakt-Markierungen](../static/img/map.png)
 *Jede Markierung trägt den Namen; ein Tippen öffnet den Kontakt direkt.*
 
 ## Kontakte finden

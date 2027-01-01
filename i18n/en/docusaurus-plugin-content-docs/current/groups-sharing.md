@@ -9,7 +9,7 @@ description: Organize contacts into groups and share them with others.
 Groups organize your contacts – and they are what you can **share**
 with others.
 
-![Group with its member list](/img/en/group-members.png)
+![Group with its member list](../../../../static/img/en/group-members.png)
 *A group shows its members. The "Sharing & permissions" tab shows who it is shared with.*
 
 ## Manage groups
@@ -33,7 +33,7 @@ remove it from the group.
 
 ## Share a group
 
-![Sharing & permissions tab with email address and role](/img/en/group-share.png)
+![Sharing & permissions tab with email address and role](../../../../static/img/en/group-share.png)
 *Invite people and change their role here.*
 
 On a group's **Sharing & permissions** tab:

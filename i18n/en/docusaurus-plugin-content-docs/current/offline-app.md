@@ -8,7 +8,7 @@ description: Edit contacts offline and check when changes have synced.
 
 FriendMap also works **without an internet connection** and syncs your changes later.
 
-![Sync page with offline readiness and pending changes](/img/en/sync.png)
+![Sync page with offline readiness and pending changes](../../../../static/img/en/sync.png)
 *The Sync page shows offline readiness, pending changes, and the last sync.*
 
 ## Before you go offline

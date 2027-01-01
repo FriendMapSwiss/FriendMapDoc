@@ -9,7 +9,7 @@ description: Connect people, manage relationship types, and explore the family t
 FriendMap records **how people are connected** and shows this as a
 family tree.
 
-![Family tree with two families and colored generations](/img/en/tree.png)
+![Family tree with two families and colored generations](../../../../static/img/en/tree.png)
 *Each family has its own frame, and each generation has its own color.*
 
 ## Add relationships
@@ -27,7 +27,7 @@ another and choose the **type** – for example father, daughter, partner, or fr
 From the relationships you've recorded, FriendMap works out others, such as grandparents,
 uncles, or cousins. The **Relationships** page lists them by person:
 
-![Suggestions for Jonas Muster with explanations](/img/en/relationships.png)
+![Suggestions for Jonas Muster with explanations](../../../../static/img/en/relationships.png)
 *The suggested person and their role are at the top, with the explanation below.*
 
 1. Tap a person to open their suggestions. If there are many people, use the search above.
@@ -66,7 +66,7 @@ wheel. Tap a person to open their details.
 
 ### Search, filter, and fit to screen
 
-![Family tree with the filter open](/img/en/tree-filter.png)
+![Family tree with the filter open](../../../../static/img/en/tree-filter.png)
 *The filter shows or hides partners, friends, and the stepfamily.*
 
 - **Family selection** – choose a single family instead of all of them.
@@ -77,7 +77,7 @@ wheel. Tap a person to open their details.
 
 From a contact's details, the family tree button takes you straight to that person.
 
-<img src={require('@site/static/img/en/tree-mobile.png').default} alt="Family tree on a phone" width="300" />
+![Family tree on a phone](../../../../static/img/en/tree-mobile.png)
 
 *On a phone, the same tools sit in a compact bar above the tree.*
 

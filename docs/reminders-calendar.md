@@ -8,7 +8,7 @@ description: An Geburtstage und Termine erinnern lassen, Push nutzen und einen K
 
 FriendMap erinnert dich an Geburtstage, weitere Daten und Haustier-Termine.
 
-![Benachrichtigungs-Einstellungen mit Erinnerungszeit](/img/profile-notifications.png)
+![Benachrichtigungs-Einstellungen mit Erinnerungszeit](../static/img/profile-notifications.png)
 *Unter Profil → Benachrichtigungen legst du fest, woran und wann erinnert wird.*
 
 ## Erinnerungen einrichten

@@ -9,7 +9,7 @@ description: Account, display, time zone, default groups, and personal settings.
 Your profile is organized into tabs. Settings under **Display** are saved immediately; for
 your account and notifications, use the save button.
 
-![Profile with the Account, Display, Notifications, and Security tabs](/img/en/profile-display.png)
+![Profile with the Account, Display, Notifications, and Security tabs](../../../../static/img/en/profile-display.png)
 *Your profile brings together account, display, notifications, and security.*
 
 ## Account

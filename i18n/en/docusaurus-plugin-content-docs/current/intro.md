@@ -20,5 +20,5 @@ birthdays and family relationships. You decide which groups to share.
 - [Share a group with friends](groups-sharing.md)
 - [Edit contacts offline and sync changes](offline-app.md)
 
-![FriendMap dashboard with upcoming birthdays and dates](/img/en/dashboard.png)
+![FriendMap dashboard with upcoming birthdays and dates](../../../../static/img/en/dashboard.png)
 *The dashboard greets you with upcoming birthdays, other dates, and a calendar.*

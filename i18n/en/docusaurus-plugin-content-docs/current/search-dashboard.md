@@ -19,12 +19,12 @@ Search finds contacts by many details at once:
 Multiple words are **combined** (all of them must match). Linked people
 appear only **once**. Search also works offline.
 
-![Contact list with search field and results](/img/en/contacts-list.png)
+![Contact list with search field and results](../../../../static/img/en/contacts-list.png)
 *Search covers names, addresses, phone numbers, email addresses, notes, and pets at the same time.*
 
 ## Dashboard
 
-![Dashboard with birthdays, name days, and other dates](/img/en/dashboard.png)
+![Dashboard with birthdays, name days, and other dates](../../../../static/img/en/dashboard.png)
 *What's coming up at a glance.*
 
 The dashboard sums up what matters most:

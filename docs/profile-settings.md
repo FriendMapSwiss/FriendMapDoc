@@ -9,7 +9,7 @@ description: Konto, Anzeige, Zeitzone, Standard-Gruppen und persönliche Einstel
 Dein Profil ist in Reiter gegliedert. Einstellungen unter **Anzeige** speichern sofort,
 bei Konto und Benachrichtigungen tippst du auf **Speichern**.
 
-![Profil mit den Reitern Konto, Anzeige, Benachrichtigungen und Sicherheit](/img/profile-display.png)
+![Profil mit den Reitern Konto, Anzeige, Benachrichtigungen und Sicherheit](../static/img/profile-display.png)
 *Das Profil bündelt Konto, Anzeige, Benachrichtigungen und Sicherheit.*
 
 ## Konto

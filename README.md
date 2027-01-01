@@ -12,4 +12,6 @@ die Geburtstage deiner Familie im Blick behalten oder eine Gruppe mit Freunden t
 - [Einen Stammbaum erstellen](docs/relationships-tree.md)
 - [Eine Gruppe teilen](docs/groups-sharing.md)
 
-[Zum Handbuch](docs/intro.md) · [English guide](i18n/en/docusaurus-plugin-content-docs/current/intro.md)
+[Zum Handbuch](https://friendmapswiss.github.io/FriendMapDoc/) · [English guide](https://friendmapswiss.github.io/FriendMapDoc/en/)
+
+![FriendMap mit Geburtstagen und Kalender](static/img/dashboard.png)

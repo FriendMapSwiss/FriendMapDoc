@@ -9,7 +9,7 @@ description: Kontakte in Gruppen ordnen und mit anderen teilen.
 Gruppen ordnen deine Kontakte – und sind die Einheit, die du mit anderen **teilen**
 kannst.
 
-![Gruppe mit Mitgliederliste](/img/group-members.png)
+![Gruppe mit Mitgliederliste](../static/img/group-members.png)
 *Eine Gruppe zeigt ihre Mitglieder. Mit wem sie geteilt ist, steht im Reiter „Teilen & Freigaben".*
 
 ## Gruppen verwalten
@@ -33,7 +33,7 @@ höchstens aus der Gruppe.
 
 ## Eine Gruppe teilen
 
-![Reiter Teilen & Freigaben mit E-Mail-Adresse und Rolle](/img/group-share.png)
+![Reiter Teilen & Freigaben mit E-Mail-Adresse und Rolle](../static/img/group-share.png)
 *Hier lädst du Personen ein und änderst ihre Rolle.*
 
 Im Reiter **Teilen & Freigaben** einer Gruppe:

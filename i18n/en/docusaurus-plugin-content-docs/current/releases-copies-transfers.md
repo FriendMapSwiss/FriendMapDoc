@@ -9,7 +9,7 @@ description: Give permission for, copy, or transfer contacts that involve anothe
 When several people work together, contacts belong to different owners.
 FriendMap has clear rules about who can do what.
 
-![Permission requests and copy notices on the group page](/img/en/releases.png)
+![Permission requests and copy notices on the group page](../../../../static/img/en/releases.png)
 *Permission requests and notices about copies appear on the group page.*
 
 ## Permissions

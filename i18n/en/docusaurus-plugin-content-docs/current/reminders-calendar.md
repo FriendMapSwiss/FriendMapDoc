@@ -8,7 +8,7 @@ description: Get reminders for birthdays and dates, use push notifications, and 
 
 FriendMap reminds you of birthdays, other dates, and pet dates.
 
-![Notification settings with reminder time](/img/en/profile-notifications.png)
+![Notification settings with reminder time](../../../../static/img/en/profile-notifications.png)
 *Under Profile → Notifications, you decide what you're reminded of and when.*
 
 ## Set up reminders

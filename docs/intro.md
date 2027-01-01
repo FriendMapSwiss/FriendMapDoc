@@ -21,5 +21,5 @@ Du entscheidest, welche Gruppen du mit anderen teilst.
 - [Eine Gruppe mit Freunden teilen](groups-sharing.md)
 - [Kontakte offline bearbeiten und Änderungen abgleichen](offline-app.md)
 
-![FriendMap-Dashboard mit anstehenden Geburtstagen und Terminen](/img/dashboard.png)
+![FriendMap-Dashboard mit anstehenden Geburtstagen und Terminen](../static/img/dashboard.png)
 *Das Dashboard begrüsst dich mit anstehenden Geburtstagen, weiteren Daten und einem Kalender.*

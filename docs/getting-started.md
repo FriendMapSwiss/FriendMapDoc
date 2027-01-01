@@ -14,7 +14,7 @@ description: Konto anlegen, anmelden und den ersten Kontakt erfassen.
 3. Über den Link legst du dein **Passwort** fest. Das Passwort braucht mindestens
    10 Zeichen und verschiedene Zeichenarten.
 
-![Registrierungsformular von FriendMap](/img/register.png)
+![Registrierungsformular von FriendMap](../static/img/register.png)
 *Die Registrierung fragt nur Name und E-Mail-Adresse; das Passwort setzt du über den Link aus der E-Mail.*
 
 Alternativ meldest du dich mit **Google** an – dann brauchst du kein eigenes Passwort.

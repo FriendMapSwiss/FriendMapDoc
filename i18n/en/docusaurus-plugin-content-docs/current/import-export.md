@@ -9,7 +9,7 @@ description: Import and export contacts using vCard files.
 You can bring in contacts from other sources and export your contacts
 again.
 
-![Import preview with new relationships and differing details](/img/en/import-preview.png)
+![Import preview with new relationships and differing details](../../../../static/img/en/import-preview.png)
 *For each person, the preview shows what is new and what differs from your details.*
 
 ## Import
@@ -22,7 +22,7 @@ Export your contacts from your other address book as a **vCard file** (.vcf).
    and unchanged people help you keep track.
 4. Start the import with the button at the bottom.
 
-![Import with group selection and filters](/img/en/import-start.png)
+![Import with group selection and filters](../../../../static/img/en/import-start.png)
 *Choose the groups first, then the people.*
 
 Large files are saved **in blocks**, and a bar shows the progress. Keep the page open
@@ -59,7 +59,7 @@ If a contact belongs to someone else, it can only join your group with their con
 After the import, **Request approval** asks for all missing permissions at once. Each owner gets only one
 email.
 
-![Import result with the button for requesting permissions](/img/en/import-result.png)
+![Import result with the button for requesting permissions](../../../../static/img/en/import-result.png)
 *After the import, you see what was created and completed, and where permission is missing.*
 
 ### Addresses on the map
@@ -72,7 +72,7 @@ a while until all of them appear on the [map](map.md).
 The **Recent imports** tab shows which contacts your last five imports created and which ones
 you have edited since. You can **delete** selected contacts there. This can't be undone.
 
-![Recent imports with the newly created contacts](/img/en/imports.png)
+![Recent imports with the newly created contacts](../../../../static/img/en/imports.png)
 *Contacts that were only completed are not in this list.*
 
 In the contact list, the **Last import** filter shows only the new contacts from your latest import.

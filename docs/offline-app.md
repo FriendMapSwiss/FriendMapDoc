@@ -8,7 +8,7 @@ description: Kontakte ohne Internet bearbeiten und den Abgleich prüfen.
 
 FriendMap funktioniert auch **ohne Internet** und gleicht Änderungen später ab.
 
-![Sync-Seite mit Offline-Bereitschaft und offenen Änderungen](/img/sync.png)
+![Sync-Seite mit Offline-Bereitschaft und offenen Änderungen](../static/img/sync.png)
 *Die Sync-Seite zeigt die Offline-Bereitschaft, offene Änderungen und den letzten Abgleich.*
 
 ## Vor dem Offline-Arbeiten

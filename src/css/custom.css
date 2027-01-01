@@ -29,3 +29,5 @@
   box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
   max-width: 100%;
 }
+
+.markdown img[src*="tree-mobile"] { width: 300px; height: auto; }

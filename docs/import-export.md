@@ -9,7 +9,7 @@ description: Kontakte als vCard importieren und exportieren.
 Du kannst Kontakte aus anderen Quellen übernehmen und deine Kontakte wieder
 ausgeben.
 
-![Import-Vorschau mit neuen Verbindungen und abweichenden Angaben](/img/import-preview.png)
+![Import-Vorschau mit neuen Verbindungen und abweichenden Angaben](../static/img/import-preview.png)
 *Die Vorschau zeigt je Person, was neu ist und was von deinen Angaben abweicht.*
 
 ## Importieren
@@ -22,7 +22,7 @@ Exportiere deine Kontakte im bisherigen Adressbuch als **vCard-Datei** (.vcf).
    Filtern **Neu**, **Geändert** und **Unverändert** behältst du die Übersicht.
 4. Tippe auf **Importieren**.
 
-![Import mit Gruppenauswahl und Filtern](/img/import-start.png)
+![Import mit Gruppenauswahl und Filtern](../static/img/import-start.png)
 *Zuerst die Gruppen, dann die Personen auswählen.*
 
 Grosse Dateien werden **in Blöcken** gespeichert, ein Balken zeigt den Fortschritt.
@@ -60,7 +60,7 @@ Gehört ein Kontakt jemand anderem, darf er nur mit dessen Zustimmung in deine G
 Nach dem Import kannst du mit **Freigabe anfragen** alle fehlenden Freigaben auf einmal
 anfragen. Jeder Eigentümer erhält dafür nur eine E-Mail.
 
-![Ergebnis des Imports mit dem Knopf Freigabe anfragen](/img/import-result.png)
+![Ergebnis des Imports mit dem Knopf Freigabe anfragen](../static/img/import-result.png)
 *Nach dem Import siehst du, was angelegt und ergänzt wurde und wo eine Freigabe fehlt.*
 
 ### Adressen auf der Karte
@@ -74,7 +74,7 @@ Unter **Letzte Importe** siehst du, welche Kontakte deine letzten fünf Importe 
 angelegt haben und welche du seither bearbeitet hast. Ausgewählte kannst du dort wieder
 **löschen**. Das lässt sich nicht rückgängig machen.
 
-![Letzte Importe mit den neu angelegten Kontakten](/img/imports.png)
+![Letzte Importe mit den neu angelegten Kontakten](../static/img/imports.png)
 *Kontakte, die nur ergänzt wurden, stehen nicht in dieser Liste.*
 
 In der Kontaktliste zeigt der Filter **Letzter Import** nur die neuen Kontakte des

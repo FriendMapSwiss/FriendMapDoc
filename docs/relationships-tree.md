@@ -9,7 +9,7 @@ description: Personen verbinden, Beziehungstypen pflegen und den Stammbaum erkun
 FriendMap hält fest, **wie Menschen zueinander gehören**, und zeigt das als
 Stammbaum.
 
-![Stammbaum mit zwei Familien und farbigen Generationen](/img/tree.png)
+![Stammbaum mit zwei Familien und farbigen Generationen](../static/img/tree.png)
 *Jede Familie hat einen eigenen Rahmen, jede Generation eine eigene Farbe.*
 
 ## Beziehungen erfassen
@@ -27,7 +27,7 @@ anderen und wählst den **Typ** – zum Beispiel Vater, Tochter, Partnerin, Freu
 Aus den erfassten Verbindungen leitet FriendMap weitere ab, zum Beispiel Grosseltern,
 Onkel oder Cousinen. Auf der Seite **Beziehungen** stehen sie nach Person geordnet:
 
-![Vorschläge für Jonas Muster mit Begründung](/img/relationships.png)
+![Vorschläge für Jonas Muster mit Begründung](../static/img/relationships.png)
 *Fett steht die vorgeschlagene Person mit ihrer Rolle, darunter die Begründung.*
 
 1. Tippe auf eine Person, um ihre Vorschläge zu öffnen. Bei vielen Personen hilft die
@@ -68,7 +68,7 @@ Mausrad. Ein Tippen auf eine Person öffnet ihr Detail.
 
 ### Suchen, filtern, einpassen
 
-![Stammbaum mit geöffnetem Filter](/img/tree-filter.png)
+![Stammbaum mit geöffnetem Filter](../static/img/tree-filter.png)
 *Der Filter blendet Partner, Freunde und Stieffamilie ein oder aus.*
 
 - **Alle Familien** – wähle hier eine einzelne Familie aus.
@@ -79,7 +79,7 @@ Mausrad. Ein Tippen auf eine Person öffnet ihr Detail.
 
 Aus dem Kontakt-Detail kommst du mit **Stammbaum** direkt zu dieser Person.
 
-<img src={require('@site/static/img/tree-mobile.png').default} alt="Stammbaum auf dem Handy" width="300" />
+![Stammbaum auf dem Handy](../static/img/tree-mobile.png)
 
 *Auf dem Handy stehen dieselben Werkzeuge kompakt über dem Baum.*
 
